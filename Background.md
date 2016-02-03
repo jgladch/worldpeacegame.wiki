@@ -1,4 +1,4 @@
-The World Peace Game was an idea conceived of by Buckminster Fuller in the 1960's.
+The World Peace Game was an idea conceived of by Buckminster Fuller in the 1960's. We're going to bring it back to modernity.
 
 ![Dymaxion map](http://i.imgur.com/e4HjHNS.jpg)
 
